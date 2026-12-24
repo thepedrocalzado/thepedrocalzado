@@ -1,39 +1,39 @@
-<a href="https://pedrocalzado.dev"><img src="img/portada.png" alt="Pedro Calzado, desarrollador de software y divulgador tech. pedrocalzado.dev"></a>
+<a href="https://pedrocalzado.dev"><img src="img/portada.png" alt="Pedro Calzado, software developer and tech communicator. pedrocalzado.dev"></a>
 
-# Hola, soy Pedro 👋
+# Hi, I'm Pedro 👋
 
-Desarrollador de software entre Madrid y Mallorca. Hago aplicaciones Android e iOS, paneles de KPI, integraciones y automatización con IA. También escribo sobre lo que voy aprendiendo.
+I'm a software developer based in Madrid and Mallorca, Spain. I build Android and iOS apps, KPI dashboards, integrations and AI automation. I also write about what I learn along the way.
 
-**[Web](https://pedrocalzado.dev)** · **[Artículos](https://pedrocalzado.dev/articulos)** · **[LinkedIn](https://www.linkedin.com/in/pedro-calzado/)** · **[YouTube](https://www.youtube.com/@PedroCalzadoMartinez)** · **[X](https://x.com/PedroCalzado)** · **[Substack](https://substack.com/@pedrocalzado)** · **[Instagram](https://www.instagram.com/thepedrocalzado)**
+**[Website](https://pedrocalzado.dev)** · **[Articles](https://pedrocalzado.dev/articulos)** · **[LinkedIn](https://www.linkedin.com/in/pedro-calzado/)** · **[YouTube](https://www.youtube.com/@PedroCalzadoMartinez)** · **[X](https://x.com/PedroCalzado)** · **[Substack](https://substack.com/@pedrocalzado)** · **[Instagram](https://www.instagram.com/thepedrocalzado)**
 
-## Proyectos
+## Projects
 
 ### [Play2TV](https://github.com/thepedrocalzado/play2tv)
 
-Envía señales y vídeos desde Linux a las teles de tu red. Encuentra los televisores DLNA y convierte solo lo que la tele no puede reproducir. Código abierto, en Python y GTK 4. [Descargar](https://github.com/thepedrocalzado/play2tv/releases/latest)
+Send streams and videos from Linux to the TVs on your network. It finds DLNA TVs by itself and converts only what the TV cannot play. Open source, built with Python and GTK 4. [Download](https://github.com/thepedrocalzado/play2tv/releases/latest)
 
-### [Incendios en Tiempo Real](https://incendiostiemporeal.es/)
+### [Incendios en Tiempo Real](https://incendiostiemporeal.es/) (Wildfires in Real Time)
 
-Un mapa que reúne los focos de calor que detectan los satélites de la NASA y las incidencias en carretera de la DGT. Lo creé en agosto de 2025 para quienes estaban lejos de casa y querían saber qué ocurría cerca de su pueblo. Lo recogieron 12 medios, entre ellos La Vanguardia, 20minutos e IB3. [Historia y prensa](https://pedrocalzado.dev/proyectos/incendios-en-tiempo-real)
+A map of Spain that brings together the hotspots detected by NASA satellites and the road incidents published by the DGT, Spain's traffic authority. I created it in August 2025 for people who were far from home and wanted to know what was happening near their town. It was featured in 12 media outlets, including La Vanguardia, 20minutos and IB3. [Story and press](https://pedrocalzado.dev/proyectos/incendios-en-tiempo-real) (in Spanish)
 
-### [Laboratorio](https://pedrocalzado.dev/laboratorio) y [herramientas gratuitas](https://pedrocalzado.dev/herramientas)
+### [Lab](https://pedrocalzado.dev/laboratorio) and [free tools](https://pedrocalzado.dev/herramientas)
 
-Experimentos interactivos sobre cobros duplicados, consultas N+1, paginación y decimales. Y utilidades sin registro: formateador JSON, conversor UTC, comparador de textos y calculadora de ahorro.
+Interactive experiments on duplicate payments, N+1 queries, pagination and decimals. Plus tools that need no sign-up: a JSON formatter, a UTC converter, a text diff and a savings calculator. In Spanish.
 
-## Para leer
+## Articles
 
-- [25 caracteres y tu servidor al 100 %: así funciona un ReDoS](https://pedrocalzado.dev/articulos/una-regex-puede-colgar-tu-servidor-redos)
-- [Tu UUID v4 cae en cualquier parte del índice: el v7 llega ordenado](https://pedrocalzado.dev/articulos/uuid-v4-clave-primaria-indice-uuid-v7)
-- [El bug entró hace 200 commits: git bisect lo encuentra en unas 8 pruebas](https://pedrocalzado.dev/articulos/el-bug-entro-hace-200-commits-git-bisect)
+I write in Spanish. A few to start with:
 
-[Todos los artículos](https://pedrocalzado.dev/articulos) · [RSS](https://pedrocalzado.dev/rss.xml)
+- [How a 25-character input can take your server to 100% CPU: ReDoS](https://pedrocalzado.dev/articulos/una-regex-puede-colgar-tu-servidor-redos)
+- [UUID v4 lands anywhere in your index, v7 arrives in order](https://pedrocalzado.dev/articulos/uuid-v4-clave-primaria-indice-uuid-v7)
+- [The bug came in 200 commits ago: git bisect finds it in about 8 tests](https://pedrocalzado.dev/articulos/el-bug-entro-hace-200-commits-git-bisect)
 
-## Con qué trabajo
+[All articles](https://pedrocalzado.dev/articulos) · [RSS](https://pedrocalzado.dev/rss.xml)
+
+## What I work with
 
 React · Next.js · TypeScript · Python · Docker
 
-## ¿Hablamos?
+## Get in touch
 
-Escríbeme a [hola@pedrocalzado.dev](mailto:hola@pedrocalzado.dev).
-
-<sub>I'm Pedro, a software developer based in Madrid and Mallorca, Spain. I build mobile apps, dashboards, integrations and AI automation. Feel free to write in English.</sub>
+Write to me at [hola@pedrocalzado.dev](mailto:hola@pedrocalzado.dev), in English or Spanish.
