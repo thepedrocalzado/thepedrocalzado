@@ -1,4 +1,4 @@
-<a href="https://pedrocalzado.dev"><img src="img/portada.png" alt="Pedro Calzado, software developer and tech communicator. pedrocalzado.dev"></a>
+<a href="https://pedrocalzado.dev"><img src="img/cover.png" alt="Pedro Calzado, software developer and tech communicator. pedrocalzado.dev"></a>
 
 # Hi, I'm Pedro 👋
 
